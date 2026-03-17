@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-RABA940623HMCMRN06
+RABA940623HMCMRN06
